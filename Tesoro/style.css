@@ -1,0 +1,711 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+  font-family: "Digitalnumber";
+  src: url(fonts/DigitalNumbers-Regular.woff);
+  font-weight: 400;
+}
+
+:root {
+  --blackColor: #000;
+  --whiteColor: #fff;
+  --headingColor: #3C4242;
+  --peragraphColor: #8A8A8A;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 700;
+  color: var(--headingColor);
+}
+
+p {
+  margin: 0;
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--peragraphColor);
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  transition: 0.3s all ease;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  display: inline-block;
+}
+
+::selection {
+  color: white;
+  background: #161c24;
+}
+
+::-webkit-selection {
+  color: white;
+  background: #161c24;
+}
+
+::-moz-selection {
+  color: white;
+  background: #161c24;
+}
+
+/* .scrolltotop */
+.scrolltotop {
+  width: 37px;
+  height: 37px;
+  line-height: 37px;
+  border-radius: 50%;
+  background: var(--peragraphColor);
+  text-align: center;
+  font-size: 22px;
+  color: #ffffff;
+  position: fixed;
+  right: 25px;
+  bottom: 22px;
+  animation: lab_top_up 5s linear infinite;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  z-index: 1;
+  display: none;
+}
+
+.scrolltotop i {
+  color: #ffff;
+  font-size: 16px;
+}
+
+@keyframes lab_top_up {
+  0% {
+    transform: translateY(-15px);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-15px);
+  }
+}
+
+.pluse,
+.pluse2 {
+  position: relative;
+  top: 9px;
+  left: -8px;
+  z-index: -1;
+}
+
+.pluse::before,
+.pluse2::before {
+  width: 40px;
+  height: 40px;
+}
+
+.pluse::after,
+.pluse::before,
+.pluse2::after,
+.pluse2::before {
+  background: var(--peragraphColor);
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  display: block;
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 0;
+}
+
+.pluse::after,
+.pluse2::after {
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  margin-left: -15px;
+  margin-top: -15px;
+}
+
+.pluse::before {
+  -webkit-animation: pluse_animate 2.5s infinite linear;
+  animation: pluse_animate 2.5s infinite linear;
+}
+
+.pluse2::before {
+  -webkit-animation: pluse_animate 3s infinite linear;
+  animation: pluse_animate 3s infinite linear;
+}
+
+@keyframes pluse_animate {
+  0% {
+    opacity: 1;
+    -webkit-transform: translate(-50%, -50%) scale(0.3);
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+  100% {
+    opacity: 0;
+    -webkit-transform: translate(-50%, -50%) scale(2);
+    transform: translate(-50%, -50%) scale(2);
+  }
+}
+
+
+/* ==== Header Section Start Here ==== */
+
+.header-top {
+  padding: 10px 0;
+  background: #000;
+}
+
+.header-top a {
+  color: #BFBFBF;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.header-top a:hover {
+  text-decoration: underline;
+}
+
+.header-top-left a:first-child {
+  padding-right: 24px;
+}
+
+.menu-items {
+  padding: 36px 0;
+}
+
+.menu-items .menu-bar ul li a {
+  color: #484848;
+  font-size: 16px;
+  padding: 0 20px;
+}
+
+.menu-items .menu-bar ul li a i {
+  font-size: 12px;
+  padding-left: 7px;
+}
+
+.custom-hover a {
+  position: relative;
+  transition: 0.3s;
+}
+
+.custom-hover a:after {
+  left: 50%;
+  background: rgba(255, 255, 255, 0); /* Transparent white */
+  background: -moz-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(30, 30, 30, 0.7) 100%); /* Darker black */
+  background: -webkit-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(30, 30, 30, 0.7) 100%);
+  background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(30, 30, 30, 0.7) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='rgba(255,255,255,0)', endColorstr='rgba(30,30,30,0.7)', GradientType=1);
+}
+
+.custom-hover a:before {
+  right: 50%;
+  background: rgba(30, 30, 30, 0.7); /* Darker black */
+  background: -moz-linear-gradient(left, rgba(30, 30, 30, 0.7) 0%, rgba(255, 255, 255, 0.1) 100%); /* Slightly darker */
+  background: -webkit-linear-gradient(left, rgba(30, 30, 30, 0.7) 0%, rgba(255, 255, 255, 0.1) 100%);
+  background: linear-gradient(to right, rgba(30, 30, 30, 0.7) 0%, rgba(255, 255, 255, 0.1) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='rgba(30,30,30,0.7)', endColorstr='rgba(255,255,255,0.1)', GradientType=1);
+}
+
+.custom-hover a:after, .custom-hover a:before {
+	content: "";
+	display: block;
+	position: absolute;
+	width: 0;
+	height: 3px;
+	bottom: -7px;
+	transition: all 0.3s ease-in 0s;
+}
+
+.custom-hover a:hover:after {
+	width: 50%;
+	left: 0;
+}
+
+.custom-hover a:hover:before {
+	right: 0;
+	width: 50%;
+}
+
+.menu-items .menu-bar ul li {
+  position: relative;
+}
+
+.menu-items .menu-bar ul ul {
+  position: absolute;
+  transition: 0.3s;
+}
+
+
+.menu-items .menu-bar ul ul {
+  position: absolute;
+  background: #f1f0f0;
+  transform: translateY(15px);
+  border-radius: 5px;
+  padding: 9px 3px;
+  visibility: hidden;
+  opacity: 0;
+  z-index: 2;
+}
+
+.menu-items .menu-bar ul ul li a {
+  display: inline-block;
+  width: 120px;
+  padding: 5px 7px 5px 12px;
+}
+
+.menu-items .menu-bar ul ul li a:hover {
+  transform: translate(3px);
+}
+
+.menu-items .menu-bar ul li:hover > ul {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(5px);
+}
+
+.menu-items .menu-bar ul ul li a:hover::after,
+.menu-items .menu-bar ul ul li a:hover::before {
+  display: none;
+}
+
+.menu-items .menu-right a {
+  padding-left: 22px;
+}
+
+.menu-items .menu-logo img {
+  max-width: 100%;
+}
+
+.offcanvas-start .offcanvas-header {
+  padding-top: 30px;
+  padding-bottom: 35px;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.offcanvas-body {
+  margin: 0;
+  padding: 0;
+}
+
+.offcanvas-body .side-bar-menu {
+  padding-top: 35px;
+}
+
+.offcanvas-body .side-bar-menu ul li {
+  display: block;
+  position: relative;
+}
+
+.offcanvas-body .side-bar-menu ul li a {
+  color: #484848;
+  font-size: 16px;
+  padding: 12px 20px;
+  width: 100%;
+  transition: 0.3s;
+  border-left: 2px solid transparent;
+}
+
+.offcanvas-body .side-bar-menu ul li a:hover {
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-left: 2px solid #484848;
+}
+
+.offcanvas-body .side-bar-menu ul li a i {
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.offcanvas-body .side-bar-menu ul li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+.mobile-sub-menu {
+  display: none;
+}
+
+.offcanvas-header .btn-close {
+  box-shadow: none !important;
+}
+/* ==== Header Section Start Here ==== */
+
+
+/* ==== Hero Section Start Here ==== */
+
+.single-slider {
+  height: 720px;
+  position: relative;
+}
+
+.second-slider,
+.first-slider {
+  background-image: url(images/bannar-image.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.first-slider-content {
+  padding-left: 90px;
+}
+
+.first-slider-content h6 {
+  padding-top: 130px;
+  font-size: 32px;
+  color: #fff;
+  text-transform: capitalize;
+  font-weight: 400;
+  font-family: "Poppins", serif;
+  transition-delay: 0.1s;
+}
+
+.first-slider-content h2 {
+  padding-top: 40px;
+  font-size: 78px;
+  font-weight: 700;
+  color: #fff;
+  text-transform: capitalize;
+  font-family: "Poppins", serif;
+  transition-delay: 0.2s;
+}
+
+.first-slider-content h4 {
+  padding-top: 40px;
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+  text-transform: capitalize;
+  transition-delay: 0.3s;
+}
+
+.first-slider-content a {
+  margin-top: 40px;
+  font-size: 24px;
+  padding: 16px 72px;
+  border-radius: 8px;
+  background: #fff;
+  font-weight: 700;
+  color: #3C4242;
+  text-transform: capitalize;
+  font-family: "Poppins", serif !important;
+  transition-delay: 0.4s;
+}
+
+.first-slider-content a:hover {
+  background: #dad7d7;
+}
+
+.hero-section .owl-prev img {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 20px;
+}
+
+.hero-section .owl-next img {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 20px;
+}
+
+.hero-section .owl-dots {
+  position: absolute;
+  bottom: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero-section .owl-theme .owl-dots .owl-dot span {
+  width: 62px;
+  height: 10px;
+  margin: 5px 1px;
+  background: #C7B7AE;
+}
+
+.hero-section .owl-theme .owl-dots .owl-dot.active span {
+  background-color: #fff;
+}
+
+
+.first-slider-content > * {
+  transform: translateY(30px);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.8s;
+}
+
+.hero-section .owl-item.active .first-slider-content > * {
+  transform: translateY(0px);
+  opacity: 1;
+  visibility: visible;
+}
+/* ==== Hero Section End Here ==== */
+
+
+/* Slider Section */
+.slider-section {
+  padding: 90px 0;
+}
+/* Slider Section */
+
+
+/* ==== Cloth Section Start Here ==== */
+
+.cloth-section {
+  padding: 35px 0;
+}
+
+.cloth-items img {
+  width: 100%;
+}
+
+.cloth-items {
+  position: relative;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 15px;
+}
+
+.cloth-section-items {
+  margin: 0 -15px;
+}
+
+.cloth-items-text {
+  position: absolute;
+  bottom: 48px;
+  z-index: 2;
+}
+
+.cloth-items-text h4 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cloth-items::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  z-index: 1;
+  border-radius: 24px;
+}
+
+/* ==== Cloth Section End Here ==== */
+
+
+/* ==== Winter Collection Start Here ==== */
+
+.winter-section {
+  padding: 70px 0;
+}
+
+.winter-section-cnt h2 {
+  padding-left: 28px;
+  font-size: 34px;
+  font-weight: 700;
+  position: relative;
+}
+
+.winter-section-cnt h2::after {
+  position: absolute;
+  content: "";
+  height: 30px;
+  width: 6px;
+  border-radius: 10px;
+  background: #BF526F;
+  display: block;
+  left: 0;
+  top: 0;
+}
+
+.winter-items {
+  padding-top: 65px;
+}
+
+.winter-items-image {
+  position: relative;
+}
+
+.winter-items-pos {
+  padding: 27px 20px 0;
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  right: 0;
+}
+
+.winter-items-pos p,
+.winter-items-pos a {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 10px;
+  background: #fff;
+  color: #000;
+}
+
+.winter-items-pos a {
+  color: #3C4242;
+  font-size: 12px;
+}
+
+.winter-items-text {
+  padding-top: 16px;
+  align-items: end;
+}
+
+.winter-items-text h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3C4242;
+}
+
+.winter-items-text span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #807D7E;
+}
+
+.winter-items-text strong {
+  font-size: 14px;
+  font-weight: 700;
+  color: #3C4242;
+}
+
+.winter-items-text del {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #807D7E;
+}
+
+.winter-section .owl-dots {
+  display: none;
+}
+/* ==== Winter Collection End Here ==== */
+
+
+/* ==== Promotion Collection Start Here ==== */
+
+.promotion-section {
+  padding: 90px 0;
+  display: grid;
+  grid-template-columns: 45% 55%;
+}
+
+.promotion-section-left {
+  padding-left: calc((100vw - 1220px) / 2);
+}
+
+.promotion-section-left h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #484848;
+  font-family: "Poppins", serif;
+}
+
+.promotion-section-left p {
+  padding-top: 8px;
+  font-size: 14px;
+  color: #8A8A8A;
+}
+
+.promotion-section-left a {
+  margin-top: 32px;
+  padding: 16px 27px;
+  font-size: 14px;
+  border-radius: 8px;
+  background: #000;
+  color: #fff;
+  font-family: "Poppins", serif;
+  transition: 0.3s;
+}
+
+.promotion-section-left a:hover {
+  background: #3b3a3a;
+}
+
+.promotion-section-timer h4 {
+  padding-top: 40px;
+  padding-bottom: 15px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #484848;
+}
+
+.promotion-section-timer .countdown {
+  display: flex;
+}
+
+/* .promotion-section-timer .countdown div {
+  text-align: center;
+} */
+
+.promotion-section-timer .countdown span {
+  height: 62px;
+  width: 62px;
+  line-height: 62px;
+  margin-right: 12px;
+  font-size: 28px;
+  border-radius: 4px;
+  color: #484848;
+  display: inline-block;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  text-align: center;
+  font-family: "Digitalnumber";
+}
+
+.promotion-section-timer .day-text p {
+  padding-top: 12px;
+  font-size: 20px;
+  color: #484848;
+  padding-left: 5px;
+}

@@ -1,0 +1,840 @@
+/*
+====================================
+large Screen - Others
+====================================
+*/
+
+@media screen and (min-width: 1400px) and (max-width: 1550px) {
+    .main-navbar {
+        width: calc(100% - 60px);
+    }
+    .product-left-col {
+        padding-left: 40px;
+    }
+    .product-right-col {
+        padding-right: 40px;
+    }
+}
+
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+    .main-navbar {
+        max-width: 1120px;
+    }
+    .header-hero-content img {
+        max-width: calc(100% - 25%);
+    }
+    .offcanvas-body ul li a {
+        font-size: 58px;
+        padding-left: 60px;
+    }
+    .offcanvas-body ul li a:hover {
+        padding-left: 67px;
+    }
+    .single-dealer-slide h3 {
+        font-size: 46px;
+    }
+    .select-dealer-slide-wrapper .owl-item {
+        margin-right: 35px !important;
+    }
+    .single-dealer-slide {
+        border-radius: 46px;
+    }
+    .become-member-content h2 {
+        font-size: 48px;
+    }
+    .become-member-content p br {
+        display: none !important;
+    }
+    .shope-culumn-inner {
+        padding-bottom: 150px;
+        padding-top: 50px;
+    }
+    .shope-culumn-inner .single-seller {
+        margin: 0 6px;
+        min-height: 355px;
+        margin-bottom: 100px;
+    }
+    .single-sellers-row {
+        grid-template-columns: 30% 70%;
+    }
+    .sellers-details {
+        padding-left: 20px;
+    }
+    .profile-sellers-details .old-orders .single-seller {
+        margin: 0 15px;
+    }
+    .profile-sellers-details .recomandate {
+        padding-top: 198px;
+        padding-bottom: 145px;
+    }
+    .product-left-col {
+        padding-top: 145px;
+        padding-left: calc((100vw - 1140px) / 2);
+        padding-right: 35px;
+    }
+    .product-right-col {
+        padding-right: calc((100vw - 1140px) / 2);
+        padding-left: 35px;
+    }
+    .product-recomandate-area .recomandate {
+        padding-top: 45px;
+        padding-bottom: 60px;
+    }
+    .select-dealer-area {
+        padding-bottom: 115px !important;
+    }
+}
+
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .header-area {
+        min-height: 85vh;
+    }
+    .main-navbar {
+        max-width: 940px;
+    }
+    .header-hero-content img {
+        max-width: calc(100% - 37%);
+    }
+    .offcanvas-body ul li a {
+        font-size: 52px;
+        padding-left: 60px;
+    }
+    .offcanvas-body ul li a:hover {
+        padding-left: 67px;
+    }
+    .our-brand-content p {
+        font-size: 29px;
+    }
+    .single-seller {
+        min-height: 400px;
+        margin: 0 10px;
+    }
+    .become-member-content h2 {
+        font-size: 42px;
+    }
+    .become-member-content p br {
+        display: none !important;
+    }
+    .become-member-content {
+        padding-right: 10px;
+    }
+    .become-member-area {
+        padding-top: 10px;
+    }
+    .footer-bottom {
+        margin-top: 160px;
+    }
+    .footer-area {
+        padding-bottom: 55px;
+    }
+    .shope-culumn-inner .single-seller {
+        margin: 0 6px;
+        min-height: 355px;
+        margin-bottom: 70px;
+    }
+    .single-sellers-row {
+        grid-template-columns: 30% 70%;
+    }
+    .sellers-details {
+        padding-left: 10px;
+    }
+    .shope-culumn-inner {
+        padding-bottom: 115px;
+        padding-top: 40px;
+    }
+    .single-seller.margin-b-0 {
+        margin-bottom: 70px !important;
+    }
+    .profile-sellers-details .old-orders {
+        padding: 0px;
+    }
+    .profile-sellers-details .recomandate {
+        padding-top: 118px;
+        padding-bottom: 105px;
+    }
+    .profile-sellers-details .recomandate h2 {
+        font-size: 42px;
+    }
+    .profile-ellepse {
+        padding-left: 0px;
+    }
+    .product-left-col {
+        padding-top: 135px;
+        padding-left: calc((100vw - 960px) / 2);
+        padding-right: 25px;
+    }
+    .product-right-col {
+        padding-right: calc((100vw - 960px) / 2);
+        padding-left: 25px;
+    }
+    .left-col-content-inner h3 {
+        font-size: 43px;
+        margin-top: 10px;
+    }
+    .product-left-col .back-arrow a {
+        font-size: 28px;
+    }
+    .left-col-content-inner .squre-view-box {
+        max-width: 235px;
+        min-height: 235px;
+        margin-bottom: 36px;
+    }
+    .left-col-content-inner .svb-wrapper span {
+        max-width: 50px;
+        min-height: 50px;
+        line-height: 50px;
+        border-radius: 11px;
+    }
+    .left-col-content-inner .product-prices h5 {
+        font-size: 26px;
+    }
+    .product-right-col-inner p {
+        font-size: 20px;
+    }
+    .product-recomandate-area .recomandate {
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+    .chart-header h2 {
+        font-size: 33px;
+    }
+    .select-dealer-area {
+        padding-bottom: 110px !important;
+    }
+   
+}
+
+@media screen and (max-width: 991px) {
+    .product-left-col {
+        padding-top: 135px;
+        padding-left: 16px;
+        padding-right: 16px;
+        max-width: 230px;
+        left: -100%;
+        transition: 0.3s;
+        position: fixed;
+        z-index: 3;
+    }
+    .product-right-col {
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 138px;
+        max-width: 230px;
+        right: -100%;
+        transition: 0.3s;
+        position: relative;
+        position: fixed;
+        z-index: 3;
+    }
+    .product-middle-col {
+        max-width: 100%;
+        background-image: none;
+        width: 100%;
+    }
+    .mobile-images {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 600px;
+    }
+    .product-header-area .main-navbar {
+        top: 27px;
+    }
+    .product-right-col .back-arrow {
+        padding-bottom: 100px;
+    }
+    .product-right-col .back-arrow a {
+        font-size: 24px;
+        padding-right: 6px;
+        transition: 0.2s;
+    }
+    .product-right-col .back-arrow a:hover {
+        opacity: 0.7;
+    }
+    .left-col-content-inner h3 {
+        font-size: 35px;
+        margin-top: 10px;
+    }
+    .product-left-col .back-arrow a {
+        font-size: 24px;
+    }
+    .left-col-content-inner .squre-view-box {
+        max-width: 190px;
+        min-height: 190px;
+        margin-bottom: 25px;
+    }
+    .left-col-content-inner .svb-wrapper span {
+        max-width: 46px;
+        min-height: 46px;
+        line-height: 46px;
+        border-radius: 11px;
+    }
+    .left-col-content-inner .product-prices h5 {
+        font-size: 21px;
+    }
+    .product-right-col-inner p {
+        font-size: 16px;
+    }
+    .left-col-content-inner .svb-wrapper {
+        gap: 7px;
+        padding: 0px;
+    }
+    .left-col-content-inner .product-prices {
+        gap: 8px;
+        padding: 0px;
+        margin-top: 20px;
+    }
+    .left-col-content-inner .product-prices p i {
+        font-size: 13px;
+    }
+    .select-your-size {
+        gap: 6px;
+        margin-top: 37px;
+        margin-bottom: 31px;
+    }
+    .select-your-size span {
+        height: 36px;
+        width: 34px;
+        line-height: 36px;
+        font-size: 13px;
+        letter-spacing: 0;
+    }
+    .product-colors span {
+        height: 35px;
+        width: 35px;
+    }
+    .product-colors {
+        gap: 8px;
+        padding-right: 0;
+    }
+    .product-middle-col-inner a {
+        font-size: 21px;
+        line-height: 30px;
+    }
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .header-area {
+        min-height: 70vh;
+    }
+    .main-navbar {
+        max-width: 700px;
+    }
+    .header-hero-content img {
+        max-width: calc(100% - 36%);
+    }
+    .offcanvas-body ul li a {
+        font-size: 52px;
+        padding-left: 60px;
+    }
+    .offcanvas-body ul li a:hover {
+        padding-left: 67px;
+    }
+    .single-dealer-slide h3 {
+        font-size: 40px;
+    }
+    .select-dealer-slide-wrapper .owl-item {
+        margin-right: 35px !important;
+    }
+    .single-dealer-slide {
+        border-radius: 46px;
+    }
+    .sy-dealer h2 {
+        font-size: 28px;
+    }
+    .our-brand-content p {
+        font-size: 29px;
+        letter-spacing: 2.3px;
+    }
+    .single-seller {
+        min-height: 321px;
+        margin: 0 5px;
+        padding: 20px 24px 24px 24px;
+        border-radius: 52px;
+    }
+    .best-sellers-area {
+        padding-top: 60px;
+        padding-bottom: 85px;
+    }
+    .single-seller h3 {
+        font-size: 35px;
+    }
+    .single-seller a {
+        min-height: 55px;
+        line-height: 55px;
+        font-size: 22px;
+    }
+    .best-sellers-heading h2 {
+        font-size: 32px;
+    }
+    .become-member-content h2 {
+        font-size: 42px;
+    }
+    .become-member-content {
+        padding-right: 0px;
+    }
+    .become-member-area {
+        padding-top: 10px;
+    }
+    .become-member-img {
+        margin-top: 48px;
+    }
+    .become-member-img img {
+        width: 100%;
+    }
+    .footer-bottom {
+        margin-top: 120px;
+    }
+    .footer-area {
+        padding-bottom: 55px;
+    }
+    .shope-culumn-inner .single-seller {
+        margin: 0 6px;
+        min-height: 330px;
+        margin-bottom: 70px;
+    }
+    .single-sellers-row {
+        grid-template-columns: 13% 70%;
+        margin-right: 70px;
+    }
+    .sellers-details {
+        padding-left: 10px;
+    }
+    .shope-culumn-inner {
+        padding-bottom: 115px;
+        padding-top: 40px;
+    }
+    .shope-header-area .header-hero-content img {
+        max-width: calc(100% - 53%);
+    }
+    .shope-right-culumn {
+        margin-top: 50px;
+    }
+    .about-top-cnt-pera p {
+        font-size: 33px;
+    }
+    .about-top-cnt-pera2,
+    .about-top-cnt-pera {
+        padding-bottom: 46px;
+    }
+    .about-content-inner h2 {
+        font-size: 36px;
+        padding-bottom: 38px;
+    }
+    .about-top-cnt-pera2 p {
+        font-size: 25px;
+    }
+    .about-content-inner .thank-you {
+        padding-bottom: 60px;
+    }
+    .profile-sellers-details .old-orders {
+        padding: 0px;
+    }
+    .profile-sellers-details .recomandate {
+        padding-top: 118px;
+        padding-bottom: 105px;
+    }
+    .profile-sellers-details .recomandate h2 {
+        font-size: 36px;
+        margin-bottom: 45px;
+    }
+    .profile-sellers-details .old-orders .single-seller {
+        min-height: 300px;
+    }
+    .profile-ellepse {
+        padding-left: 0px;
+        padding-bottom: 65px;
+    }
+    .profile-ellepse span {
+        font-size: 35px;
+    }
+    .product-recomandate-area .recomandate {
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+    .chart-header h2 {
+        font-size: 31px;
+    }
+    .select-dealer-area {
+        padding-bottom: 95px !important;
+    }
+    .single-dealer-slide {
+        min-height: 330px;
+    }
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 767px) {
+    .header-area {
+        min-height: 60vh;
+    }
+    .main-navbar {
+        max-width: 540px;
+        min-height: 72px;
+        padding: 0 35px;
+    }
+    .header-hero-content img {
+        max-width: calc(100% - 32%);
+    }
+    .offcanvas-body ul li a {
+        font-size: 47px;
+        padding-left: 60px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        margin-top: 3px;
+    }
+    .offcanvas-body ul li a:hover {
+        padding-left: 67px;
+    }
+    .main-navbar .menu-icon i {
+        font-size: 25px;
+    }
+    .nav-right-icons ul li a img {
+        max-width: calc(100% - 34%);
+    }
+    .nav-right-icons ul {
+        gap: 10px;
+    }
+    .offcanvas .btn-close {
+        font-size: 27px;
+    }
+    .single-dealer-slide h3 {
+        font-size: 36px;
+    }
+    .select-dealer-slide-wrapper .owl-item {
+        margin-right: 35px !important;
+    }
+    .single-dealer-slide {
+        border-radius: 46px;
+        min-height: 340px;
+    }
+    .sy-dealer {
+        padding-bottom: 45px;
+    }
+    .sy-dealer h2 {
+        font-size: 26px;
+    }
+    .our-brand-area {
+        padding-top: 12px;
+    }
+    .our-brand-content {
+        padding-bottom: 40px;
+    }
+    .our-brand-content p {
+        font-size: 22px;
+        -webkit-text-stroke: 0.2px #fff;
+        letter-spacing: 3.1px;
+        line-height: 123%;
+    }
+    .our-brand-img {
+        text-align: center;
+    }
+    .single-seller {
+        min-height: 329px;
+        margin: 0 5px;
+        padding: 20px 24px 24px 24px;
+        margin-bottom: 30px;
+        border-radius: 50px;
+    }
+    .best-sellers-area {
+        padding-top: 33px;
+        padding-bottom: 36px;
+    }
+    .single-seller h3 {
+        font-size: 33px;
+    }
+    .single-seller a {
+        min-height: 55px;
+        line-height: 55px;
+        font-size: 22px;
+    }
+    .best-sellers-heading h2 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+    .become-member-content h2 {
+        font-size: 28px;
+        padding-bottom: 10px;
+    }
+    .become-member-content {
+        padding-right: 0px;
+    }
+    .become-member-area {
+        padding-top: 10px;
+    }
+    .become-member-img {
+        margin-top: 36px;
+    }
+    .become-member-img img {
+        width: 100%;
+    }
+    .become-member-content p {
+        font-size: 16px;
+    }
+    .footer-area {
+        padding-top: 15px;
+    }
+    .footer-bottom {
+        margin-top: 60px;
+    }
+    .footer-area {
+        padding-bottom: 40px;
+    }
+    .shope-culumn-inner .single-seller {
+        margin: 0 6px;
+        min-height: 355px;
+        margin-bottom: 30px;
+    }
+    .single-sellers-row {
+        grid-template-columns: 18% 70%;
+        margin-right: 30px;
+    }
+    .sellers-details {
+        padding-left: 10px;
+    }
+    .shope-culumn-inner {
+        padding-bottom: 75px;
+        padding-top: 20px;
+    }
+    .shope-header-area .header-hero-content img {
+        max-width: calc(100% - 53%);
+    }
+    .shope-right-culumn {
+        margin-top: 20px;
+    }
+    .margin-b-0 {
+        margin-bottom: 30px !important;
+    }
+    .about-top-cnt-pera p {
+        font-size: 22px;
+    }
+    .about-top-cnt-pera2,
+    .about-top-cnt-pera {
+        padding-bottom: 30px;
+    }
+    .about-content-inner h2 {
+        font-size: 25px;
+        padding-bottom: 22px;
+    }
+    .about-top-cnt-pera2 p {
+        font-size: 17px;
+    }
+    .about-content-inner .thank-you {
+        margin-top: 35px;
+        padding-bottom: 49px;
+    }
+    .about-content-area {
+        padding-top: 46px;
+    }
+
+    .profile-sellers-details .old-orders {
+        padding: 0px;
+    }
+    .profile-sellers-details .recomandate {
+        padding-top: 40px;
+        padding-bottom: 30px;
+    }
+    .profile-sellers-details .recomandate h2 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+    .profile-ellepse {
+        padding-left: 0px;
+        padding-bottom: 40px;
+        gap: 0;
+    }
+    .profile-ellepse span {
+        font-size: 24px;
+        margin-left: -28px;
+    }
+    .profile-sellers-details .old-orders .single-seller {
+        min-height: 330px;
+    }
+    .profile-ellepse img {
+        max-width: calc(100% - 39%);
+    }
+    .profile-ellepse {
+        padding-top: 75px;
+    }
+    .product-recomandate-area .recomandate {
+        padding-top: 20px;
+        padding-bottom: 10px;
+    }
+
+    .overflow-auto-box {
+        overflow: auto;
+    }
+    .intotal-cart {
+        min-width: 720px;
+    }
+    .chart-header h2 {
+        font-size: 26px;
+    }
+    .chart-header {
+        padding-bottom: 65px;
+        padding-top: 123px;
+    }
+    .chart-header i {
+        font-size: 24px;
+    }
+    .cart-titles h3 {
+        font-size: 19px;
+    }
+    .product-view-box span {
+        height: 80px;
+        width: 80px;
+        border-radius: 16px;
+    }
+    .product-details-row {
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+    .gross-product-prices {
+        padding-top: 50px;
+        padding-bottom: 80px;
+    }
+    .gross-product-prices-inner {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .form-heading h2 {
+        font-size: 30px;
+    }
+    .form-input-wrapper {
+        width: 86%;
+    }
+    .verification-box-wrapper input {
+        height: 70px;
+        width: 47px;
+        line-height: 70px;
+        font-size: 20px;
+    }
+    .select-dealer-area {
+        padding-bottom: 70px !important;
+    }
+
+}
+
+@media screen and (max-width: 575px) {
+    .header-area {
+        min-height: 42vh;
+    }
+    .main-navbar {
+        width: calc(100% - 27px);
+        padding: 0 24px;
+        min-height: 58px;
+    }
+    .offcanvas-body ul li a {
+        font-size: 36px;
+        padding-left: 50px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        margin-top: 3px;
+    }
+    .offcanvas-body ul li a:hover {
+        padding-left: 57px;
+    }
+    .select-dealer-area {
+        padding-top: 132px;
+        padding-bottom: 50px;
+    }
+    .select-dealer-slide-wrapper .owl-item {
+        margin-right: 16px !important;
+    }
+    .single-dealer-slide {
+        min-height: 260px;
+        border-radius: 32px;
+    }
+    .single-dealer-slide h3 {
+        font-size: 28px;
+        padding-bottom: 10px;
+    }
+    .become-member-content form {
+        grid-template-columns: 1fr;
+        margin-top: 27px;
+    }
+    .become-member-content form input[type="submit"] {
+        margin-top: 15px;
+        border-radius: 8px;
+        font-size: 21px;
+    }
+    .single-sellers-row {
+        display: flex;
+        margin-right: 0px;
+    }
+    .product-sidebar-buttons button.button-left {
+        left: 40px;
+    }
+
+    .product-sidebar-buttons button.button-right {
+        right: 40px;
+    }
+    .form-heading h2 {
+        font-size: 24px;
+    }
+    .form-left-arrow a {
+        font-size: 20px;
+    }
+    .form-whole-body .form-wrapper {
+        padding: 25px 15px;
+    }
+    .form-whole-body {
+        padding: 0 13.5px;
+    }
+    .form-input-wrapper {
+        width: 92%;
+    }
+    .form-flags {
+        gap: 16px;
+    }
+    .form-input-wrapper .single-input input {
+        padding: 13px 11px;
+    }
+    .form-submit-btn input {
+        font-size: 18px;
+    }
+    .form-input-wrapper .grid-inputs {
+        gap: 13px;
+    }
+    .sing-up-with-others div a i {
+        position: absolute;
+        font-size: 24px;
+    }
+    .sing-up-with-others div:last-child a i {
+        font-size: 29px;
+    }
+    .verify-email .form-wrapper .form-heading h2 {
+        font-size: 24px;
+        padding-bottom: 20px;
+    }
+    .verify-email .form-wrapper .form-heading p {
+        font-size: 16px;
+    }
+    .verification-box-wrapper {
+        gap: 8px;
+        margin-left: 0px;
+        margin-right: 0px;
+        padding-top: 26px;
+    }
+    .verification-box-wrapper input {
+        height: 60px;
+        width: 42px;
+        line-height: 60px;
+        font-size: 18px;
+    }
+}
