@@ -153,7 +153,7 @@ ul {
 .offcanvas-body ul li a {
     width: 100%;
     display: block;
-    font-size: 62px;
+    font-size: 60px;
     color: #fff;
     padding-left: 79px;
     margin-top: 15px;
@@ -194,8 +194,6 @@ ul {
     padding-bottom: 75px;
     padding-bottom: 160px;
     margin-top: -1px;
-
-
 }
 
 .sy-dealer h2 {
@@ -275,22 +273,10 @@ ul {
 .our-brand-area {
     padding-top: 0 !important;
     padding-bottom: 50px;
-
- 
     background-image: url(our-brand-bg.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    
-
-
-
-
-
-
-
-
-
 }
 
 .our-brand-content p {
@@ -311,13 +297,7 @@ ul {
     background-position: center;
     padding-top: 79px;
     padding-bottom: 139px;
-
-
 }
-
-
-
-
 
 .best-sellers-heading h2 {
     font-size: 40px;
@@ -341,7 +321,6 @@ ul {
     padding: 27px 32px 30px 36px;
     margin: 0 30px;
     background: #1a1919a6;
-
 }
 
 .single-seller h3 {
@@ -428,7 +407,7 @@ ul {
     text-align: center;
     border: 0;
     color: #fff;
-    border-radius: 15px;
+    border-radius: 4px;
     font-size: 24px;
     transition: 0.3s;
 }
@@ -720,9 +699,6 @@ profile page design start here
 
 .profile-sellers-details .old-orders .single-seller {
     min-height: 364px;
-
-    
-
 }
 
 .profile-sellers-details .recomandate {
